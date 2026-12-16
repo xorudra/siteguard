@@ -1,0 +1,7 @@
+# AI Hulud guard: sensitive automation paths need owner review.
+# Worms plant loaders in these paths; review any change here carefully.
+/.github/ @xorudra
+/.claude/ @xorudra
+/.gemini/ @xorudra
+/.cursor/ @xorudra
+/.vscode/ @xorudra
